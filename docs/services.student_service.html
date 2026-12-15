@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module services.student_service</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="services.html" class="white">services</a>.student_service</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Ckhalid%20habib%5Cdesktop%5Csree%20project%5Cservices%5Cstudent_service.py">c:\users\khalid habib\desktop\sree project\services\student_service.py</a></td></tr></table>
+    <p><span class="code">##&nbsp;@file&nbsp;student_service.py<br>
+#&nbsp;&nbsp;@brief&nbsp;Implements&nbsp;business&nbsp;logic&nbsp;and&nbsp;service-level&nbsp;operations&nbsp;for&nbsp;students.</span></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="services.student_service.html#StudentService">StudentService</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="StudentService">class <strong>StudentService</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#StudentService">StudentService</a>(repository:&nbsp;repository.student_repository.StudentRepository)&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+@brief&nbsp;Coordinates&nbsp;student&nbsp;CRUD&nbsp;rules&nbsp;and&nbsp;hides&nbsp;repository&nbsp;internals.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="StudentService-__init__"><strong>__init__</strong></a>(self, repository: repository.student_repository.StudentRepository) -&gt; None</dt><dd><span class="code">@brief&nbsp;Initializes&nbsp;the&nbsp;service&nbsp;with&nbsp;a&nbsp;repository&nbsp;dependency.<br>
+&nbsp;<br>
+@param&nbsp;repository&nbsp;StudentRepository&nbsp;instance&nbsp;used&nbsp;for&nbsp;data&nbsp;access.</span></dd></dl>
+
+<dl><dt><a name="StudentService-add_student"><strong>add_student</strong></a>(self, student_id: str, name: str, age: int, grade: str) -&gt; None</dt><dd><span class="code">@brief&nbsp;Adds&nbsp;a&nbsp;new&nbsp;student&nbsp;after&nbsp;checking&nbsp;for&nbsp;duplicate&nbsp;IDs.<br>
+&nbsp;<br>
+@param&nbsp;student_id&nbsp;Unique&nbsp;student&nbsp;ID.<br>
+@param&nbsp;name&nbsp;Student&nbsp;full&nbsp;name.<br>
+@param&nbsp;age&nbsp;Student&nbsp;age&nbsp;in&nbsp;years.<br>
+@param&nbsp;grade&nbsp;Student&nbsp;grade&nbsp;(A-F).<br>
+@return&nbsp;None<br>
+@throws&nbsp;ValueError&nbsp;If&nbsp;student_id&nbsp;already&nbsp;exists&nbsp;or&nbsp;validation&nbsp;fails.</span></dd></dl>
+
+<dl><dt><a name="StudentService-delete_student"><strong>delete_student</strong></a>(self, student_id: str) -&gt; bool</dt><dd><span class="code">@brief&nbsp;Deletes&nbsp;a&nbsp;student&nbsp;record&nbsp;by&nbsp;ID.<br>
+&nbsp;<br>
+@param&nbsp;student_id&nbsp;Target&nbsp;student&nbsp;ID.<br>
+@return&nbsp;True&nbsp;if&nbsp;deleted,&nbsp;False&nbsp;if&nbsp;not&nbsp;found.</span></dd></dl>
+
+<dl><dt><a name="StudentService-get_all_students"><strong>get_all_students</strong></a>(self) -&gt; list[models.student.Student]</dt><dd><span class="code">@brief&nbsp;Retrieves&nbsp;all&nbsp;students&nbsp;from&nbsp;the&nbsp;repository.<br>
+&nbsp;<br>
+@return&nbsp;List&nbsp;of&nbsp;Student&nbsp;records.</span></dd></dl>
+
+<dl><dt><a name="StudentService-get_student_grade"><strong>get_student_grade</strong></a>(self, student_id: str) -&gt; str</dt><dd><span class="code">@brief&nbsp;Fetches&nbsp;a&nbsp;student's&nbsp;grade&nbsp;through&nbsp;a&nbsp;service&nbsp;facade&nbsp;method.<br>
+&nbsp;<br>
+@param&nbsp;student_id&nbsp;Target&nbsp;student&nbsp;ID.<br>
+@return&nbsp;Student's&nbsp;letter&nbsp;grade.<br>
+@throws&nbsp;LookupError&nbsp;If&nbsp;no&nbsp;student&nbsp;exists&nbsp;with&nbsp;the&nbsp;given&nbsp;ID.</span></dd></dl>
+
+<dl><dt><a name="StudentService-search_student"><strong>search_student</strong></a>(self, student_id: str) -&gt; models.student.Student | None</dt><dd><span class="code">@brief&nbsp;Searches&nbsp;for&nbsp;a&nbsp;student&nbsp;by&nbsp;ID.<br>
+&nbsp;<br>
+@param&nbsp;student_id&nbsp;Target&nbsp;student&nbsp;ID.<br>
+@return&nbsp;Student&nbsp;<a href="builtins.html#object">object</a>&nbsp;if&nbsp;found,&nbsp;else&nbsp;None.</span></dd></dl>
+
+<dl><dt><a name="StudentService-update_student"><strong>update_student</strong></a>(self, student_id: str, name: str, age: int, grade: str) -&gt; bool</dt><dd><span class="code">@brief&nbsp;Updates&nbsp;an&nbsp;existing&nbsp;student's&nbsp;details&nbsp;by&nbsp;ID.<br>
+&nbsp;<br>
+@param&nbsp;student_id&nbsp;Target&nbsp;student&nbsp;ID.<br>
+@param&nbsp;name&nbsp;New&nbsp;name.<br>
+@param&nbsp;age&nbsp;New&nbsp;age.<br>
+@param&nbsp;grade&nbsp;New&nbsp;grade.<br>
+@return&nbsp;True&nbsp;if&nbsp;updated&nbsp;successfully,&nbsp;False&nbsp;if&nbsp;student&nbsp;ID&nbsp;was&nbsp;not&nbsp;found.<br>
+@throws&nbsp;ValueError&nbsp;If&nbsp;updated&nbsp;fields&nbsp;fail&nbsp;validation.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table>
+</body></html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module repository.student_repository</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="repository.html" class="white">repository</a>.student_repository</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Ckhalid%20habib%5Cdesktop%5Csree%20project%5Crepository%5Cstudent_repository.py">c:\users\khalid habib\desktop\sree project\repository\student_repository.py</a></td></tr></table>
+    <p><span class="code">##&nbsp;@file&nbsp;student_repository.py<br>
+#&nbsp;&nbsp;@brief&nbsp;Provides&nbsp;in-memory&nbsp;storage&nbsp;and&nbsp;lookup&nbsp;operations&nbsp;for&nbsp;Student&nbsp;records.</span></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="repository.student_repository.html#StudentRepository">StudentRepository</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="StudentRepository">class <strong>StudentRepository</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#StudentRepository">StudentRepository</a>()&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+@brief&nbsp;Stores&nbsp;and&nbsp;retrieves&nbsp;Student&nbsp;objects&nbsp;by&nbsp;student&nbsp;ID.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="StudentRepository-__init__"><strong>__init__</strong></a>(self) -&gt; None</dt><dd><span class="code">@brief&nbsp;Initializes&nbsp;an&nbsp;empty&nbsp;in-memory&nbsp;student&nbsp;dictionary.</span></dd></dl>
+
+<dl><dt><a name="StudentRepository-delete"><strong>delete</strong></a>(self, student_id: str) -&gt; bool</dt><dd><span class="code">@brief&nbsp;Deletes&nbsp;a&nbsp;student&nbsp;record&nbsp;by&nbsp;ID.<br>
+&nbsp;<br>
+@param&nbsp;student_id&nbsp;Unique&nbsp;identifier&nbsp;of&nbsp;the&nbsp;student&nbsp;to&nbsp;remove.<br>
+@return&nbsp;True&nbsp;if&nbsp;a&nbsp;record&nbsp;was&nbsp;deleted,&nbsp;False&nbsp;if&nbsp;not&nbsp;found.</span></dd></dl>
+
+<dl><dt><a name="StudentRepository-find_by_id"><strong>find_by_id</strong></a>(self, student_id: str) -&gt; models.student.Student | None</dt><dd><span class="code">@brief&nbsp;Finds&nbsp;a&nbsp;student&nbsp;record&nbsp;by&nbsp;ID.<br>
+&nbsp;<br>
+@param&nbsp;student_id&nbsp;Unique&nbsp;identifier&nbsp;to&nbsp;search&nbsp;for.<br>
+@return&nbsp;Matching&nbsp;Student&nbsp;instance&nbsp;if&nbsp;found,&nbsp;otherwise&nbsp;None.</span></dd></dl>
+
+<dl><dt><a name="StudentRepository-get_all"><strong>get_all</strong></a>(self) -&gt; list[models.student.Student]</dt><dd><span class="code">@brief&nbsp;Returns&nbsp;all&nbsp;stored&nbsp;student&nbsp;records.<br>
+&nbsp;<br>
+@return&nbsp;List&nbsp;of&nbsp;all&nbsp;Student&nbsp;instances&nbsp;currently&nbsp;in&nbsp;memory.</span></dd></dl>
+
+<dl><dt><a name="StudentRepository-save"><strong>save</strong></a>(self, student: models.student.Student) -&gt; None</dt><dd><span class="code">@brief&nbsp;Inserts&nbsp;or&nbsp;updates&nbsp;a&nbsp;Student&nbsp;record&nbsp;in&nbsp;storage.<br>
+&nbsp;<br>
+@param&nbsp;student&nbsp;Validated&nbsp;Student&nbsp;instance&nbsp;to&nbsp;save.<br>
+@return&nbsp;None</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table>
+</body></html>
